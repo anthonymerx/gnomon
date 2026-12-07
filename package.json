@@ -8,9 +8,9 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/antonsoo/gnomon.git"
+    "url": "git+https://github.com/anthonymerx/gnomon.git"
   },
-  "homepage": "https://antonsoo.github.io/gnomon/",
+  "homepage": "https://anthonymerx.github.io/gnomon/",
   "keywords": [
     "sundial",
     "gnomonics",

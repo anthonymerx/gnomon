@@ -3,7 +3,7 @@
 **Design a sundial for your location. Inspect its shadow and export a construction drawing at physical scale.**
 
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/demo-antonsoo.github.io%2Fgnomon-c9a24b)](https://antonsoo.github.io/gnomon/)
+[![Live demo](https://img.shields.io/badge/demo-anthonymerx.github.io%2Fgnomon-c9a24b)](https://anthonymerx.github.io/gnomon/)
 
 ![Gnomon: a horizontal sundial being designed for San Francisco, brass theme](docs/assets/hero.png)
 
@@ -51,12 +51,12 @@ initial transfer instead of requiring a separate script at export time.
 ## Quickstart
 
 ```bash
-git clone https://github.com/antonsoo/gnomon.git && cd gnomon
+git clone https://github.com/anthonymerx/gnomon.git && cd gnomon
 npm ci
 npm run dev
 ```
 
-Use Node 24 for development. Open the printed local URL. Or use the [live demo](https://antonsoo.github.io/gnomon/) --
+Use Node 24 for development. Open the printed local URL. Or use the [live demo](https://anthonymerx.github.io/gnomon/) --
 no install needed.
 
 ## Features
@@ -333,10 +333,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`d192b41`](https://github.com/antonsoo/gnomon/tree/d192b41) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`d192b41`](https://github.com/anthonymerx/gnomon/tree/d192b41) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 [PolyForm Noncommercial 1.0.0](LICENSE) (c) 2026 Anthony Mercer.
 
 ---
 
-<sub>Part of [Officina](https://antonsoo.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/antonsoo).</sub>
+<sub>Part of [Officina](https://anthonymerx.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/anthonymerx).</sub>

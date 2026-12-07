@@ -621,14 +621,14 @@ const oracleNote = el("section", { className: "section" }, [
   el("h2", {}, ["How this is checked"]),
   el("p", { className: "orientation-text" }, [
     "The hour-line geometry is cross-checked by an independent 3D ray-casting oracle in the test suite: a second implementation, with its own sun-position formula and its own plane/ray intersection, casts the actual shadow in 3D for many latitudes, longitudes, dates and dial types and checks it lands on the hour line the dial labels — plus a direct check against the published closed-form horizontal- and vertical-dial formulas. See ",
-    el("a", { href: "https://github.com/antonsoo/gnomon#accuracy-and-limitations" }, ["Accuracy and limitations"]),
+    el("a", { href: "https://github.com/anthonymerx/gnomon#accuracy-and-limitations" }, ["Accuracy and limitations"]),
     " in the README for what is, and isn't, guaranteed.",
   ]),
 ]);
 
 const footer = el("footer", { className: "site-footer" }, [
   el("span", {}, ["Gnomon — licensed under PolyForm Noncommercial."]),
-  el("a", { href: "https://github.com/antonsoo/gnomon" }, ["Source on GitHub"]),
+  el("a", { href: "https://github.com/anthonymerx/gnomon" }, ["Source on GitHub"]),
 ]);
 
 app.append(
