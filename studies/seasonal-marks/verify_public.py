@@ -13,7 +13,7 @@ from urllib.request import Request, urlopen
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--build', type=Path, required=True)
 parser.add_argument('--out', type=Path, required=True)
-parser.add_argument('--base', default='https://antonsoo.github.io/gnomon/')
+parser.add_argument('--base', default='https://anthonymerx.github.io/gnomon/')
 args = parser.parse_args()
 files = [(p.relative_to(args.build).as_posix(), p.read_bytes())
          for p in sorted(args.build.rglob('*')) if p.is_file()]
