@@ -183,7 +183,7 @@ Browser downloads, clean-install checks and source/hosting publication are
 recorded separately in [verification](results/verification.json).
 
 The capability is now in [published source `7236c4e`](https://github.com/antonsoo/gnomon/commit/7236c4e042d07563a1dc985ffc89956480df6cc9)
-and the [live designer](https://antonsoo.github.io/gnomon/). Immutable source
+and the [live designer](https://anthonymerx.github.io/gnomon/). Immutable source
 bytes match the checked inputs; all 33 files from the tested build match their
 canonical hosted URLs. The deployment preserves all 33 earlier files other than
 the intentionally updated entrypoint; 38 canonical files match in total.
